@@ -23,7 +23,7 @@ export function App(): JSX.Element {
           setSelectedProducts={setSelectedProducts}
         />
         <section className="wines-list-area">
-          <h2 className="page_title">Our Wines</h2>
+          <h2 className="page_title">OUR WINES</h2>
           <ProductGrid
             selectedProducts={selectedProducts}
             setSelectedProducts={setSelectedProducts}

@@ -6,10 +6,10 @@
     flex-direction: column;
     justify-content: space-around;
     align-items: center;
-    width: 200px;
+    width: 350px;
     padding: var(--spacing-lg);
     overflow-x: clip;
-    box-shadow: hsl(0 0% 0 / 0.5) 4px 4px 8px;
+    box-shadow: hsla(40, 50%, 20%, 0.3) 4px 4px 8px;
     cursor: pointer;
     font-size: inherit;
     color: var(--color-text);
@@ -39,10 +39,16 @@
     font-weight: 600;
     font-family: var(--text-heading);
     font-size: var(--text-lg);
+    color: var(--color-heading);
 }
 
 .product_winery {
     font-style: italic;
+}
+
+.product_price::after {
+    content: ' • ';
+    color: var(--color-heading);
 }
 
 @media (max-width: 514px) {

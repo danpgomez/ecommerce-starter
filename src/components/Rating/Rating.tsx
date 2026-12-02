@@ -5,7 +5,7 @@ interface RatingProps {
 }
 
 function Rating({ ratingValue }: RatingProps): JSX.Element {
-    return <p className="product_rating">Average Rating: {ratingValue}</p>;
+    return <span className="product_rating">Average Rating: {ratingValue}</span>;
 }
 
 export default Rating;

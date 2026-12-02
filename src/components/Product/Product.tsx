@@ -38,8 +38,10 @@ function Product({ product, selectedProducts, setSelectedProducts }: ProductProp
       </div>
       <p className="product_title">{product.wine}</p>
       <p className="product_winery">{product.winery}</p>
-      <p className="product_price">{'$' + product.price}</p>
-      <Rating ratingValue={product.rating.average} />
+      <p>
+        <span className="product_price">{'$' + product.price}</span>
+        <Rating ratingValue={product.rating.average} />
+      </p>
     </article>
     </button>
   );

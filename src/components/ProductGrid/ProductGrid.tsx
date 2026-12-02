@@ -35,7 +35,9 @@ function ProductGrid({ selectedProducts, setSelectedProducts }: ProductGridProps
         console.error(error);
       }
 
-      const fallbackProductsWithPrice: WineProduct[] = fallbackWines.reds.map(fallbackProduct => ({
+      const winesWithSmallImages = filterWinesWithLargeImages();
+
+      const fallbackProductsWithPrice: WineProduct[] = winesWithSmallImages.map(fallbackProduct => ({
         ...fallbackProduct,
         rating: {
           ...fallbackProduct.rating,
@@ -68,6 +70,12 @@ function ProductGrid({ selectedProducts, setSelectedProducts }: ProductGridProps
 
 function generateRandomPrice() {
   return Math.round(Math.random() * 100);
+}
+
+function filterWinesWithLargeImages() {
+  const redWines = fallbackWines.reds;
+  const winesWithSmallImage = redWines.filter(wine => wine.image.endsWith("x300.png"));
+  return winesWithSmallImage;
 }
 
 export default ProductGrid;
