@@ -18,8 +18,7 @@
 }
 
 .product_card:hover {
-    border-color: var(--color-stroke);
-    border-width: 2px;
+    border: 2px solid var(--color-stroke);
 }
 
 .product_card.selected {
